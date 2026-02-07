@@ -1,0 +1,16 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+#Go
+/go.work
+/go.work.sum
+
+# ОС и редакторы
+.vscode/ 
+
+#SQLite
+*.db
